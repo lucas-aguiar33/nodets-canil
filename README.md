@@ -5,7 +5,7 @@ Projeto feito no módulo do curso Node + Typescript
 `npm i -g typescript`
 
 ### Instalação
-`npm instal`
+`npm install`
 
 ### Para rodar o projeto
 `npm run dev`
